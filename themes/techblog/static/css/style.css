@@ -355,6 +355,51 @@ blockquote p:last-child {
     margin-bottom: 0;
 }
 
+/* Tables */
+.post-body table {
+    display: block;
+    width: max-content;
+    max-width: 100%;
+    overflow-x: auto;
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    margin: 1.5rem auto;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    font-variant-numeric: tabular-nums;
+}
+
+.post-body th,
+.post-body td {
+    padding: 0.6rem 1rem;
+    border-bottom: 1px solid #e5e7eb;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.post-body th {
+    background-color: #f8f9fa;
+    color: #6b7280;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.post-body tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.post-body tbody tr:nth-child(even) {
+    background-color: #fafbfc;
+}
+
+.post-body tbody tr:hover {
+    background-color: #f1f5f9;
+}
+
 /* Code Blocks */
 pre {
     background-color: #f6f8fa;
